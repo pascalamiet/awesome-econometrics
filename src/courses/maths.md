@@ -33,6 +33,11 @@
   - **Lectures**: 38 x 0h:30 [[Material](https://people.math.ethz.ch/~abandeira//BandeiraSingerStrohmer-MDS-draft.pdf)]
   - **Topics**: SVD, PCA, Graphs, Random Projections, Concentration Inequalities
 
+- [Probability Theory I](https://www.youtube.com/playlist?list=PLrb6X_RiBI94b6dzCx-QwM-r0aZpJyPxS)
+  - **Author**: Todd Kemp (UCSD)
+  - **Year**: 2021
+  - **Topics**: Probability Spaces, Random Variables, Independence, Conditional Probability, Discrete and Continuous Distributions, Joint Distributions
+
 ## Slides
 
 - [Introduction to Probability](https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/)
