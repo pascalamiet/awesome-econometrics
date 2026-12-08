@@ -1,5 +1,9 @@
 # Mathematics Books
 
+- [Proofs: A Long-Form Mathematics Textbook](https://github.com/dukefong8/books/blob/master/Compiler/Proofs_%20A%20Long-Form%20Mathematics%20Textbook%20%28Jay%20Cummings%29.pdf)
+  - **Author**: Jay Cummings
+  - **Year**: 2025
+
 - [Introduction to Real Analysis](https://www.taylorfrancis.com/books/mono/10.1201/9781003137351/introduction-real-analysis-manfred-stoll) 
   - **Author**: Manfred Stoll 
   - **Year**: 2023
