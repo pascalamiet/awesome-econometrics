@@ -24,3 +24,7 @@
   - **Author**: Christophe Gaillac & Jérémy L'Hour 
   - **Year**: 2025
 
+- [MLmetrics: Machine Learning for Econometricians](https://mlmetrics.org/)
+  - **Author**: Onno Kleen
+  - **Year**: 2026
+
